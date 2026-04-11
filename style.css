@@ -1,0 +1,127 @@
+body {
+    background-color: gray;
+    color: #F1F5F9;
+}
+
+i {
+    transition: transform 0.3s ease;
+}
+
+i:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
+
+.navbar {
+    margin-top: 4rem;
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.navbar-brand:hover {
+    color: #344257;
+}
+.card {
+    margin-top: 5rem;
+    width: 18rem;
+    background-color: #1E2D3D;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
+.card-body {
+    background-color: #162030;
+    text-align: center;
+    padding: 1rem;
+}
+
+.card-title {
+    color: #E2E8F0;
+    font-size: 1.1rem;
+}
+
+.card-text {
+    color: #94A3B8;
+    font-size: 0.95rem;
+}
+
+
+.btn-agregar {
+    background-color: #2D3F50;
+    color: #E2E8F0;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 20px;
+    transition: transform 0.3s ease;
+}
+
+.btn-agregar:hover {
+    background-color: #3a5068;
+    color: white;
+    transform: translateY(-8px);
+}
+
+
+.contenedor-carrito {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn-vaciar {
+    margin: 0 auto;
+    padding: 6px;
+    background-color: #2D3F50;
+    width: 150px;
+    color: white;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    margin-bottom: 40px;
+}
+
+.btn-vaciar:hover {
+    background-color: #3a5068;
+    transform: translateY(-8px);
+}
+
+
+.btn-eliminar {
+    background-color: transparent;
+    margin-left: 13px;
+    border-radius: 12px;
+    border: none;
+    color:#344257;
+    font-weight: bold;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    
+}
+
+.btn-eliminar:hover {
+    background-color: #3a5068;
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
+#lista-carrito {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 15px;
+    color: black;
+}
